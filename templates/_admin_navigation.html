@@ -1,0 +1,17 @@
+<nav class="admin-nav">
+    {% if current_admin_page != 'add_position' %}
+        <a href="{{ url_for('add_position') }}" class="btn btn-red">Добавити товар</a>
+    {% endif %}
+
+    {% if current_admin_page != 'manage_menu' %}
+        <a href="{{ url_for('menu_check') }}" class="btn btn-red">Керування меню</a>
+    {% endif %}
+
+    {% if current_admin_page != 'all_users' %}
+        <a href="{{ url_for('all_users') }}" class="btn btn-red">Всі користовачі</a>
+    {% endif %}
+
+    {% if current_admin_page != 'back' %}
+        <a href="{{ url_for('menu') }}" class="btn btn-outline-red">Назад</a>
+    {% endif %}
+</nav>

@@ -1,0 +1,94 @@
+.reservation-card {
+    max-width: 640px;
+    padding: 28px;
+    background: var(--restaurant-white);
+    border: 1px solid var(--restaurant-border);
+    border-radius: 8px;
+    box-shadow: 0 14px 32px rgba(142, 20, 30, 0.12);
+}
+
+.reservation-card .form-label {
+    color: var(--restaurant-text);
+    font-weight: 700;
+}
+
+.reservation-card .form-control:focus,
+.reservation-card .form-select:focus {
+    border-color: var(--restaurant-red);
+    box-shadow: 0 0 0 0.2rem rgba(201, 20, 34, 0.18);
+}
+
+.reservation-list {
+    margin-top: 28px;
+    max-width: 760px;
+    padding: 24px;
+    background: var(--restaurant-white);
+    border: 1px solid var(--restaurant-border);
+    border-radius: 8px;
+    box-shadow: 0 14px 32px rgba(142, 20, 30, 0.1);
+}
+
+.reservation-list h2,
+.reservation-result h2 {
+    margin: 0 0 16px;
+    color: var(--restaurant-red);
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.reservation-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-top: 1px solid var(--restaurant-border);
+}
+
+.reservation-item strong,
+.reservation-item span,
+.reservation-item small {
+    display: block;
+}
+
+.reservation-item span {
+    color: var(--restaurant-muted);
+}
+
+.reservation-item small {
+    color: var(--restaurant-red);
+    font-weight: 700;
+}
+
+.reservation-empty,
+.reservation-result p {
+    margin: 0;
+    color: var(--restaurant-muted);
+}
+
+.reservation-result {
+    padding: 36px;
+    background: var(--restaurant-white);
+    border: 1px solid var(--restaurant-border);
+    border-radius: 8px;
+    box-shadow: 0 14px 32px rgba(142, 20, 30, 0.12);
+}
+
+.reservation-result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+@media (max-width: 576px) {
+    .reservation-item {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .reservation-result-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,207 @@
+:root {
+    --restaurant-red: #c91422;
+    --restaurant-red-dark: #9f0f19;
+    --restaurant-white: #ffffff;
+    --restaurant-soft: #fff5f5;
+    --restaurant-text: #231f20;
+    --restaurant-muted: #6c6768;
+    --restaurant-border: #f1d8d8;
+}
+
+body {
+    margin: 0;
+    background: var(--restaurant-white);
+    color: var(--restaurant-text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.menu-header {
+    background: var(--restaurant-red);
+    border-bottom: 4px solid var(--restaurant-red-dark);
+}
+
+.menu-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.brand-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--restaurant-white);
+    border-radius: 8px;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 112px;
+    height: 72px;
+    object-fit: contain;
+    display: block;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.cart-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 10px 16px;
+    background: var(--restaurant-white);
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 8px;
+    color: var(--restaurant-red);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(89, 0, 8, 0.14);
+}
+
+.cart-link:hover {
+    color: var(--restaurant-red-dark);
+    background: var(--restaurant-soft);
+}
+
+.cart-icon {
+    width: 18px;
+    height: 18px;
+    border: 2px solid currentColor;
+    border-top: 0;
+    border-radius: 3px 3px 5px 5px;
+    line-height: 1;
+    position: relative;
+}
+
+.cart-icon::before {
+    content: "";
+    position: absolute;
+    left: 3px;
+    right: 3px;
+    top: -8px;
+    height: 8px;
+    border: 2px solid currentColor;
+    border-bottom: 0;
+    border-radius: 8px 8px 0 0;
+}
+
+.logout-link {
+    width: 46px;
+    min-width: 46px;
+    padding: 10px;
+    margin-left: 24px;
+}
+
+.logout-icon {
+    width: 20px;
+    height: 20px;
+    border: 2px solid currentColor;
+    border-right: 0;
+    border-radius: 4px 0 0 4px;
+    position: relative;
+}
+
+.logout-icon::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 2px;
+    right: -4px;
+    top: 8px;
+    background: currentColor;
+}
+
+.logout-icon::after {
+    content: "";
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    right: -5px;
+    top: 5px;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    transform: rotate(45deg);
+}
+
+.menu-page {
+    background: var(--restaurant-white);
+    min-height: calc(100vh - 100px);
+}
+
+.menu-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.menu-title-row h1 {
+    margin: 0;
+    color: var(--restaurant-red);
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.menu-title-row p {
+    margin: 6px 0 0;
+    color: var(--restaurant-muted);
+}
+
+.btn-red {
+    background: var(--restaurant-red);
+    border-color: var(--restaurant-red);
+    color: var(--restaurant-white);
+    font-weight: 600;
+}
+
+.btn-red:hover {
+    background: var(--restaurant-red-dark);
+    border-color: var(--restaurant-red-dark);
+    color: var(--restaurant-white);
+}
+
+.btn-outline-red {
+    background: var(--restaurant-white);
+    border-color: var(--restaurant-red);
+    color: var(--restaurant-red);
+    font-weight: 600;
+}
+
+.btn-outline-red:hover {
+    background: var(--restaurant-red);
+    border-color: var(--restaurant-red);
+    color: var(--restaurant-white);
+}
+
+@media (max-width: 576px) {
+    .brand-logo {
+        width: 92px;
+        height: 60px;
+    }
+
+    .menu-title-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .cart-link span:last-child {
+        display: none;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .logout-link {
+        margin-left: 14px;
+    }
+}

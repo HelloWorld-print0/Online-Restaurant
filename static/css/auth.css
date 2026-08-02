@@ -1,0 +1,89 @@
+.auth-page {
+    min-height: calc(100vh - 100px);
+    background: var(--restaurant-white);
+}
+
+.auth-layout {
+    display: grid;
+    place-items: center;
+    min-height: calc(100vh - 100px);
+    padding: 40px 16px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px;
+    background: var(--restaurant-white);
+    border: 1px solid var(--restaurant-border);
+    border-radius: 8px;
+    box-shadow: 0 14px 32px rgba(142, 20, 30, 0.12);
+}
+
+.auth-card h1 {
+    margin: 0 0 8px;
+    color: var(--restaurant-red);
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.auth-card p {
+    margin: 0;
+    color: var(--restaurant-muted);
+}
+
+.auth-form {
+    display: grid;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.auth-form .form-label {
+    margin-bottom: 6px;
+    color: var(--restaurant-text);
+    font-weight: 700;
+}
+
+.auth-form .form-control:focus {
+    border-color: var(--restaurant-red);
+    box-shadow: 0 0 0 0.2rem rgba(201, 20, 34, 0.18);
+}
+
+.auth-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.auth-switch {
+    margin-top: 20px;
+    color: var(--restaurant-muted);
+}
+
+.auth-switch a {
+    color: var(--restaurant-red);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    color: var(--restaurant-red-dark);
+}
+
+.auth-alerts {
+    display: grid;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+@media (max-width: 576px) {
+    .auth-card {
+        padding: 24px;
+    }
+
+    .auth-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
